@@ -1,0 +1,9 @@
+# Keep the build context to what the image actually needs: the Go sources and
+# the module files. dist/ binaries, .git, docs and CI files are not required.
+
+*
+!Dockerfile
+!go.mod
+!go.sum
+!cmd
+!internal

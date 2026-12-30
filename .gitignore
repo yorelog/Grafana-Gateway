@@ -1,0 +1,15 @@
+# Build output
+/dist/
+*.exe
+*.test
+*.out
+coverage.*
+
+# Local environment
+.env
+*.local
+
+# Editor / OS
+.idea/
+.vscode/
+.DS_Store
